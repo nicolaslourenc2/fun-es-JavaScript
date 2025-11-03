@@ -1,5 +1,5 @@
 # Funcoes JavaScript
-Aplicacao em JavaScript que utiliza funções para realizar operaçõesmatemáticas e manipulação de dados.
+Aplicacao em JavaScript que utiliza funções para realizar operações matemáticas e manipulação de dados.
 
 # Funcoes
 soma, sub, mul, div: 4 funções nomeadas que recebem 2 parametros e retornam uma operação matematica com esses valores. 
